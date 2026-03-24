@@ -1,0 +1,4 @@
+{
+  "rewrites": [{ "source": "/(.*)", "destination": "/wedding-invitation/$1" }],
+  "cleanUrls": true
+}
